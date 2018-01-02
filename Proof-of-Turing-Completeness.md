@@ -37,7 +37,7 @@ Now, a correspondence between Premier and any tag system can be made. Let's tran
 o' i*nQiLnIUp
 ```
 
-Additionally, the last line must be the initial word (stored in Premier's data section). Next, to encode the halting symbol **H**, one adds `:`H= "0e"\*T` to the program, replacing `H` with **H**. (Any termination logic may be substituted instead. For example, to have the ending condition be words of length `1`, one could use `Qli-1 = "0e"\*T`.)
+Additionally, the last line must be the initial word (stored in Premier's data section). Next, to encode the halting symbol **H**, one adds ``:`H= "0e"\*T`` to the program, replacing `H` with **H**. (Any termination logic may be substituted instead. For example, to have the ending condition be words of length `1`, one could use `Qli-1 = "0e"\*T`.)
 
 
 Now, for each (**S**, **T**) &in; **P**, where **S** is the symbol and **T** is the resultant production, append:
